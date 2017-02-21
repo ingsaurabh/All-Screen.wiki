@@ -1,6 +1,3 @@
-**Privacy policy**
-
-
 In order to access private data, the app needs a permission.
 
 
